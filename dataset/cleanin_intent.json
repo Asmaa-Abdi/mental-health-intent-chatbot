@@ -1,0 +1,8166 @@
+[
+  {
+    "text":"Hi",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good evening",
+    "intent":"greeting"
+  },
+  {
+    "text":"What's up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey bot",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello there",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there",
+    "intent":"greeting"
+  },
+  {
+    "text":"How are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Is anyone there?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hola",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good day",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What's going on?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How's it going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What's happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you",
+    "intent":"greeting"
+  },
+  {
+    "text":"Howdy",
+    "intent":"greeting"
+  },
+  {
+    "text":"What's new?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How are you doing?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How's your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How are things?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what's up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s life?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s up with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, good to see you",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s it going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s everything?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What's good?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s going on with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning, how are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Greetings",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there, how’s everything?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How are you feeling?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, how’s life?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s it going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Sup?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your day going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Morning",
+    "intent":"greeting"
+  },
+  {
+    "text":"Evening",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good afternoon",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s going on today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s your mood?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how have you been?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, my friend",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, how’ve you been?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you today",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, it’s been a while!",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s life treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s the weather?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s the vibe today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, what’s up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s going on?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you again",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your evening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s everything on your end?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s the latest?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what’s new with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s work going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your morning?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s up with your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s up with life?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, any news?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s it going today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s the latest with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, feeling good?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s happening around here?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, anything interesting happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, any exciting news?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s everything in your world?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to hear from you!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how are you today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s your week?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s your mood today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you again, how’s everything?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there, what’s new today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s your day treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, feeling alright?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your weekend going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s the day going for you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s the good word?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s up with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How have you been doing?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, good to chat with you",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s going on in your world?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s going on with you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, anything interesting happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s it going today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good day to you",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s everything on your side?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s life treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s your plan today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s your vibe?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, anything fun happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s everything at your end?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s life?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s good today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s new in your world?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s on your mind?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s new on your end?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How are you feeling today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, feeling good today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"How’s your day looking?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, everything going alright?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s going on with your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your work day going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s the weather today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s everything going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how's it going today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how have you been?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what's happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, what's new?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning, how's your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how are things going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s the vibe?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your day going so far?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s the latest update?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there, feeling good today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Howdy, what’s up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good evening, how are you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, anything exciting happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s up with your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s life treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there, hope you’re doing well!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your weekend?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, hope your day is great!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, long time no see!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! How’s life?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, how’s your afternoon?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s everything at your side?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s the good news?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your mood today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you, how’s it going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, hope you're having a good day!",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s up, how’s it going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s new in your world?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what’s your plan today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your energy today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s been going on?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good day, how are you feeling?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what’s the highlight of your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, anything fun happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s the start of your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your schedule looking?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s on your mind?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, hope you’re feeling great today!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, hope today is treating you well!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! Anything planned for today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your evening going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, feeling refreshed today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s going on? Hope all is well!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s happening in your world?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your spirit today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s the weather where you are?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s your workflow today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, what’s the latest?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! Hope today is smooth for you.",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, any big plans for the week?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, feeling productive today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s the start of your day been?",
+    "intent":"greeting"
+  },
+  {
+    "text":"What’s up, how’s your motivation today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s something exciting about today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you! What’s on your agenda?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s bringing you joy today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s your current mood?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, any good vibes today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what’s the best thing about today so far?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s the morning treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, anything new happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! Feeling energized?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, what’s keeping you busy today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s up with your plans?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, hope everything is smooth!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, how’s your day unfolding?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s the week treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, good to see you here again!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning, how’s the grind?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s keeping you inspired today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your productivity today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, hope you’re staying positive!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, how’s your focus today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good evening! How was your day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s the atmosphere around you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, feeling optimistic today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, hope you’re having a relaxing day!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your mindset right now?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good day, anything exciting coming up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, what’s on your to-do list today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s something cool that happened?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi there, how’s the day treating you?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s one good thing about today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s your energy level?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! Anything interesting going on?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, hope you’re feeling refreshed!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s the start of your weekend?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s your workflow going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s your vibe today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s the balance between work and rest?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good to see you! Hope you’re doing well!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey there, how’s the atmosphere today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, anything positive happening?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s been on your mind today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, hope your day is peaceful!",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good morning! Hope things are going well.",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s the creative energy today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s your perspective on the day?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, anything fun lined up?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s bringing you peace today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hi, how’s your mental space today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, what’s making you smile today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Good day! Anything new?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Yo, how’s your drive today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hey, how’s the momentum going?",
+    "intent":"greeting"
+  },
+  {
+    "text":"Hello, what’s keeping you motivated today?",
+    "intent":"greeting"
+  },
+  {
+    "text":"I'm stressed",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling stressed",
+    "intent":"stress"
+  },
+  {
+    "text":"So much stress",
+    "intent":"stress"
+  },
+  {
+    "text":"Too much stress",
+    "intent":"stress"
+  },
+  {
+    "text":"This is stressful",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel overwhelmed",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling overwhelmed",
+    "intent":"stress"
+  },
+  {
+    "text":"Overwhelmed with everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't handle this",
+    "intent":"stress"
+  },
+  {
+    "text":"This is too much to handle",
+    "intent":"stress"
+  },
+  {
+    "text":"Too much to deal with",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm under too much pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling pressured",
+    "intent":"stress"
+  },
+  {
+    "text":"Pressure is too much",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm so exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"Mentally exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"Anxiety is taking over",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling tense",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling so tense",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm mentally drained",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel stuck",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm stuck in this",
+    "intent":"stress"
+  },
+  {
+    "text":"Feeling frustrated",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm so frustrated",
+    "intent":"stress"
+  },
+  {
+    "text":"Work is stressing me out",
+    "intent":"stress"
+  },
+  {
+    "text":"Too much work",
+    "intent":"stress"
+  },
+  {
+    "text":"Too many things at once",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't relax",
+    "intent":"stress"
+  },
+  {
+    "text":"No time to relax",
+    "intent":"stress"
+  },
+  {
+    "text":"My mind won't stop",
+    "intent":"stress"
+  },
+  {
+    "text":"Can't stop overthinking",
+    "intent":"stress"
+  },
+  {
+    "text":"Overthinking too much",
+    "intent":"stress"
+  },
+  {
+    "text":"I just need a break",
+    "intent":"stress"
+  },
+  {
+    "text":"I need some time off",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything feels too heavy",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel burnt out",
+    "intent":"stress"
+  },
+  {
+    "text":"Burned out from work",
+    "intent":"stress"
+  },
+  {
+    "text":"My energy is drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't focus",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't concentrate",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel so anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't stop thinking",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm constantly thinking",
+    "intent":"stress"
+  },
+  {
+    "text":"My head is spinning",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is too much right now",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't keep up",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel lost",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m overwhelmed by everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm mentally exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to take a step back",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is too overwhelming",
+    "intent":"stress"
+  },
+  {
+    "text":"My mind is racing",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't breathe",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m having a hard time coping",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel paralyzed by stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t catch a break",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel cornered",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t keep it together",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel on edge",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm constantly under stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm juggling too much",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm drowning in tasks",
+    "intent":"stress"
+  },
+  {
+    "text":"Too much is piling up",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't seem to catch up",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to escape",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't handle everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm losing control",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m going crazy",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m falling apart",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't stop stressing",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel burnt out from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m overwhelmed by work",
+    "intent":"stress"
+  },
+  {
+    "text":"I have too many responsibilities",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't handle the pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m at my breaking point",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m struggling to keep it together",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a break from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm mentally foggy",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm overwhelmed by thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling suffocated",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t keep up with everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m drowning",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m feeling weighed down",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't find peace of mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm in over my head",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything feels too fast",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m struggling to cope",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m losing it",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t manage everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm getting overwhelmed",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m always anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"My thoughts are all over the place",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't focus on anything",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't relax my mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m feeling under pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't handle all these emotions",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't catch my breath",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like there’s no escape",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m constantly stressed out",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm losing focus",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel so burnt out",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally trapped",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to get away from this",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is falling apart",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel too much pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't deal with all the pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm struggling to focus",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel emotionally exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m carrying the world on my shoulders",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't breathe",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m suffocating",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel overwhelmed by work and life",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel stuck in my head",
+    "intent":"stress"
+  },
+  {
+    "text":"I need some time alone",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t get my mind to stop",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m trapped",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to step away from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm breaking down",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't deal with all this stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a mental break",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel burnt out by everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't cope with the pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m drowning in tasks",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel overwhelmed with my emotions",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel too mentally taxed",
+    "intent":"stress"
+  },
+  {
+    "text":"I need some space",
+    "intent":"stress"
+  },
+  {
+    "text":"I need time to unwind",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t handle these emotions",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm always under stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm overthinking everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m losing my mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel emotionally drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm constantly thinking about work",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m falling apart mentally",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't escape",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like there’s no way out",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to clear my mind",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything feels too much to handle",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm at my limit",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't deal with everything at once",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't keep going",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m so mentally fatigued",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to disconnect",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to unwind for a bit",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t manage all these thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel overwhelmed by life",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel so stressed out",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything seems too difficult right now",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel overwhelmed by everything going on",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to get away for a while",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm mentally exhausted from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I need some time to breathe",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel stuck in a loop",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t seem to relax",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling uneasy",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely overwhelmed",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't handle all this pressure",
+    "intent":"stress"
+  },
+  {
+    "text":"My mind is overloaded",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't slow down my thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm constantly feeling anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything feels too much to handle right now",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel emotionally drained today",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m struggling with my emotions",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel exhausted all the time",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel suffocated by stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't find any peace",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling completely lost",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a break from all this stress",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is too overwhelming for me",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm drowning in my thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I have no control",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm stuck in a stressful cycle",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't shut my brain off",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling trapped in my own mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to clear my head",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm running on empty",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm mentally exhausted from life",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel buried under stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't concentrate at all",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm stuck in this stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to escape my thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely drained today",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is getting too overwhelming",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m drowning in responsibilities",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m so overwhelmed I can’t think",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t focus on anything because of stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I have no energy left",
+    "intent":"stress"
+  },
+  {
+    "text":"My stress levels are through the roof",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't function properly",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm emotionally overwhelmed",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m about to break down",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally stuck",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a way to calm down",
+    "intent":"stress"
+  },
+  {
+    "text":"I’m feeling the weight of everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm spiraling",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't get my stress under control",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally exhausted from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm feeling so much tension",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want to shut off my mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I need to step back",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t handle all these emotions right now",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I need a long break",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely overworked",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm constantly overwhelmed by life",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't seem to relax no matter what",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is stressing me out",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally fragile",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want some peace of mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm stuck in my anxious thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to slow down but I can’t",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm about to collapse",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally paralyzed",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t take much more of this stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want to escape my worries",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel so on edge lately",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I have no mental energy left",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to unplug from everything",
+    "intent":"stress"
+  },
+  {
+    "text":"My head feels heavy with stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel so emotionally worn out",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't deal with life right now",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like my mind is racing non-stop",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel stuck in a never-ending loop",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want a moment of peace",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm completely burnt out from stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like my emotions are all over the place",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm struggling to hold it together",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a mental reset",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel weighed down by everything",
+    "intent":"stress"
+  },
+  {
+    "text":"My thoughts feel out of control",
+    "intent":"stress"
+  },
+  {
+    "text":"I can't shake this anxious feeling",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel emotionally overloaded",
+    "intent":"stress"
+  },
+  {
+    "text":"Everything is making me anxious",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to find a way to calm my mind",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like my stress levels are maxed out",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm under a dark cloud",
+    "intent":"stress"
+  },
+  {
+    "text":"My brain feels like it's on overdrive",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want to turn my brain off",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I’m about to explode from stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely emotionally drained",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I can't stop worrying",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to find a way to relax",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I'm carrying too much",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm struggling to get through today",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely out of sorts",
+    "intent":"stress"
+  },
+  {
+    "text":"I just want to escape this feeling",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel mentally and emotionally exhausted",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like everything is spinning out of control",
+    "intent":"stress"
+  },
+  {
+    "text":"I can’t stop overthinking every little thing",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like my stress is taking over",
+    "intent":"stress"
+  },
+  {
+    "text":"I need to take a deep breath but I can’t",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm at my wit's end with stress",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel like I have too much on my plate",
+    "intent":"stress"
+  },
+  {
+    "text":"I need a way to slow down my thoughts",
+    "intent":"stress"
+  },
+  {
+    "text":"I feel completely overwhelmed with life",
+    "intent":"stress"
+  },
+  {
+    "text":"I'm depressed",
+    "intent":"depression"
+  },
+  {
+    "text":"Feeling depressed",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so low",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm feeling hopeless",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel empty inside",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything feels pointless",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't find joy in anything",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel worthless",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like giving up",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm stuck in a dark place",
+    "intent":"depression"
+  },
+  {
+    "text":"Nothing seems to matter",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't feel like doing anything",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm tired of everything",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't take it anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so alone",
+    "intent":"depression"
+  },
+  {
+    "text":"I just want to disappear",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel broken",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like a failure",
+    "intent":"depression"
+  },
+  {
+    "text":"Life feels so heavy",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel numb",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't keep going like this",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't know what's the point anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm so tired of pretending",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like crying",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm so lost",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm drowning",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't see a way out",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm tired of fighting",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so empty",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel invisible",
+    "intent":"depression"
+  },
+  {
+    "text":"Nothing brings me happiness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel depressed",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm in a depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm in depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm battling depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is taking over",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't escape depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm so deep in depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel hopeless and depressed",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything feels like depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't get out of this depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is draining me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel stuck in depression",
+    "intent":"depression"
+  },
+  {
+    "text":"This depression is too much",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm overwhelmed by depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm stuck in a depression hole",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is controlling me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm drowning in depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel empty because of depression",
+    "intent":"depression"
+  },
+  {
+    "text":"This depression feels endless",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't shake off this depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I just want to escape this depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is all I feel",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel hopeless in this depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Nothing feels right because of depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression makes everything harder",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel numb because of depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like depression has taken over my life",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't know how to deal with this depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is making everything feel pointless",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t stop thinking about how sad I feel",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so broken inside",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything feels hopeless",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't find meaning in anything",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm trapped in this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to get out of this dark place",
+    "intent":"depression"
+  },
+  {
+    "text":"I just want to stop feeling like this",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m fading away",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t imagine things getting better",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so disconnected from everyone",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm losing my mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't feel like myself anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like there’s no way out",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel exhausted by this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything seems harder than it should be",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel emotionally drained",
+    "intent":"depression"
+  },
+  {
+    "text":"I just want to give up",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm struggling to find motivation",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't find the strength to keep going",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t want to wake up sometimes",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm carrying a heavy burden",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything feels like a burden",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel lost in this world",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't see any purpose in my life",
+    "intent":"depression"
+  },
+  {
+    "text":"I just feel numb to everything",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm constantly exhausted from this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel overwhelmed by everything",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m trapped in my own head",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm drowning in my emotions",
+    "intent":"depression"
+  },
+  {
+    "text":"Nothing feels fulfilling anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t feel like trying anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm being crushed by sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I can't find any light",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I've lost everything",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't feel like I belong anywhere",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm stuck in a loop of sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve been abandoned",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't see a way out of this pain",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like there's no way to move forward",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm fading from existence",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like a ghost in my own life",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't stop feeling empty",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm losing control",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t feel like I’m ever going to be happy",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my heart is broken",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my life is falling apart",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to deal with this emptiness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like everything is a blur",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t seem to shake this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel disconnected from everything and everyone",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t want to do anything",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I don’t matter",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m not good enough",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like a burden to others",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel completely alone",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like no one understands",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm being buried by this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m invisible",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t keep pretending that I’m okay",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I've lost my way",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like nothing ever changes",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel stuck in a never-ending sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I can’t trust myself anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't feel like I can do anything right",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so disconnected from everyone around me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like everything I do is pointless",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm drowning in my own mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel hopeless about the future",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm sinking deeper into sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't stop feeling down",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel trapped by my own thoughts",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't see a way to fix this",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel paralyzed by this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know if I can handle this anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm breaking inside",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to deal with my feelings",
+    "intent":"depression"
+  },
+  {
+    "text":"I just want to feel normal again",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve lost my sense of self",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t feel like I belong here",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything feels so heavy and dark",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel completely drained emotionally",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm disappearing",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m stuck in a dark place",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm constantly falling",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel overwhelmed by my emotions",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm losing everything",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to keep going",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I can't keep up",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't know what to do anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel trapped in my depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I can't escape this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is suffocating me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m drowning in my thoughts",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t see a future for myself",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my emotions are shutting down",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm exhausted from feeling this way",
+    "intent":"depression"
+  },
+  {
+    "text":"Nothing feels real anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm falling apart",
+    "intent":"depression"
+  },
+  {
+    "text":"I'm tired of feeling like this every day",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is taking over my mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t fight this anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"Everything just feels meaningless",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm sinking deeper into my depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t recognize myself anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm losing all hope",
+    "intent":"depression"
+  },
+  {
+    "text":"I wake up feeling defeated every day",
+    "intent":"depression"
+  },
+  {
+    "text":"This sadness won't let go of me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel so mentally drained",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t find peace in anything",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm locked in a dark room",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is making me numb",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my emotions have shut off",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t remember what happiness feels like",
+    "intent":"depression"
+  },
+  {
+    "text":"It’s like I'm stuck in an endless cycle of pain",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my mind is breaking down",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't have the energy to pretend anymore",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my depression is swallowing me whole",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t feel strong enough to keep going",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m falling deeper and deeper",
+    "intent":"depression"
+  },
+  {
+    "text":"My heart feels like it’s sinking",
+    "intent":"depression"
+  },
+  {
+    "text":"Every day feels heavier than the last",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my emotions are too much to handle",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m buried under my sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m running out of strength",
+    "intent":"depression"
+  },
+  {
+    "text":"I don't know how to pull myself out of this",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m drowning in my own pain",
+    "intent":"depression"
+  },
+  {
+    "text":"This sadness feels never-ending",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel trapped in my own head",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my mind is collapsing",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t see past my depression",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my depression is consuming me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m fading away into nothingness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m just going through the motions",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t find a way to lift this weight off me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like everything is slipping away",
+    "intent":"depression"
+  },
+  {
+    "text":"My thoughts feel so dark and heavy",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel stuck in this mental fog",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t focus on anything because of this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my depression is crushing me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m disappearing inside myself",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm completely shattered",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to find my way out of this",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve lost all motivation",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my depression is endless",
+    "intent":"depression"
+  },
+  {
+    "text":"This sadness is eating me alive",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve lost control of my mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm stuck in a downward spiral",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve lost all my strength",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is making every day unbearable",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m sinking into nothingness",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to climb out of this hole",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m barely holding on",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m constantly on the verge of breaking",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m lost in the darkness of my mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m walking through life like a ghost",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is making everything seem impossible",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to escape this mental prison",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve been drained of all happiness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m spiraling out of control",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression is keeping me stuck in place",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m drowning in negativity",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m trapped under the weight of my thoughts",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I can’t move forward because of my sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m collapsing under this emotional weight",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression has turned everything grey",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m stuck in a never-ending nightmare",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I can’t breathe under this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"My depression makes me feel like I'm nothing",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like there’s no hope left for me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my sadness is taking control",
+    "intent":"depression"
+  },
+  {
+    "text":"I don’t know how to deal with these emotions",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve been drained of all energy",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm losing myself to depression",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression makes even the smallest things feel overwhelming",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I have no fight left in me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m watching my life fall apart",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like depression is chaining me down",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m stuck in a pit of despair",
+    "intent":"depression"
+  },
+  {
+    "text":"I can’t imagine a life without this sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm carrying an unbearable weight",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm sinking further every day",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my depression won’t let me rest",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’m frozen in time, stuck in sadness",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I have no control over my own mind",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my sadness is suffocating me",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I’ve lost my sense of purpose",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like my emotions are too overwhelming to handle",
+    "intent":"depression"
+  },
+  {
+    "text":"Depression makes everything feel like an impossible task",
+    "intent":"depression"
+  },
+  {
+    "text":"I feel like I'm drowning in my own darkness",
+    "intent":"depression"
+  },
+  {
+    "text":"I need motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I feel inspired",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm looking for motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a boost",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some inspiration",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm looking for inspiration",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel motivated",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need energy to keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to get started",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm ready to take action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel driven",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a spark of inspiration",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm ready to move forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to push myself",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to keep me going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm excited to get started",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay focused",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to find my passion",
+    "intent":"motivation"
+  },
+  {
+    "text":"I feel like I can do more",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm looking for something that inspires me",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some positive energy",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to find my drive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel excited again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I'm ready to be productive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a reason to keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to keep going strong",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need help staying focused",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find my motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel energized",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m ready to give it my all",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay inspired",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a little push",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to feel energized",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel unstoppable",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some guidance to stay focused",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to discover my passion",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to keep my momentum going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay on track",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be more productive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to keep moving forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find my spark",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel confident again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to make progress",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to find my inner drive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some encouragement",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m looking for a source of energy",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to achieve something today",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a burst of energy",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to reach my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to be inspired again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m looking for a new challenge",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay on task",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to overcome procrastination",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to feel motivated to take action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m searching for my purpose",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to ignite my passion",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay motivated",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel like I’m accomplishing something",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay driven",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m looking for ways to stay inspired",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some inspiration to keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel passionate again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to push past my limits",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to work hard every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a reason to push through",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m looking for a boost of confidence",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to take the first step",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a fresh burst of motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel unstoppable again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to be more focused",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to get things done today",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel on top of things",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be productive every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to inspire me",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to achieve my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay motivated throughout the day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a strong sense of purpose",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m searching for my motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to push me forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel like I’m making progress",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel productive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to focus on my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find the drive to succeed",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be driven to accomplish things",
+    "intent":"motivation"
+  },
+  {
+    "text":"I’m looking for ways to stay productive",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to push myself to succeed",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to find my focus",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to get motivated again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to break through my limits",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be inspired to work harder",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find my inner fire",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to fuel my motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be excited to work",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to get my energy back",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel excited about my tasks",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be more driven in life",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to get my focus back",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to feel that motivation again",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel like I can conquer anything",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to break free from distractions",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel strong and motivated",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need a burst of positive energy",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to take charge of my life",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay committed to my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need help to stay focused on my work",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay inspired to keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay on track with my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some motivation to start my day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be able to focus on my tasks",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some energy to keep moving forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel energized and ready to go",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to remind me to keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find new inspiration every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel excited about my dreams",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel motivated to reach my potential",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay energized throughout the day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need something to inspire me to succeed",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel driven and unstoppable",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to find the energy to keep pushing",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to find the motivation to get things done",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be excited to achieve my dreams",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay focused on my mission",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay motivated no matter what",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to feel like I’m on the right path",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to wake up feeling motivated",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to push through my challenges",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to develop a strong mindset",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to believe in myself",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to chase my dreams with passion",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay consistent with my efforts",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be inspired to take action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to overcome my doubts",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to build unstoppable momentum",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to remind myself why I started",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to set and achieve big goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay disciplined and focused",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be motivated to improve myself",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay strong and push forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to make progress every single day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to be determined to succeed",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to get out of my comfort zone",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to take massive action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay inspired no matter what",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to focus on positive growth",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to make each day count",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to rise above my struggles",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel the fire of ambition",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay dedicated to my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to accomplish great things",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to have a winning mindset",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay resilient and strong",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to push past my fears",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to embrace challenges with confidence",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to be consistent in my efforts",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to transform my life with hard work",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay focused on my vision",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel inspired to take action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to develop unshakable self-belief",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to unlock my full potential",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to fuel my ambition with action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to create the future I desire",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay motivated even on tough days",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to turn obstacles into opportunities",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to build a habit of success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be driven by my passion",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to cultivate a success mindset",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to break free from self-doubt",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to work hard and stay patient",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be inspired to push forward",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to trust the process and keep going",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to maximize my potential every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay motivated through adversity",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to rise above negativity and doubt",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay committed to my vision",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to develop an unbreakable willpower",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to be laser-focused on my success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to build habits that drive success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to strengthen my motivation daily",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to surround myself with positivity",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to learn and grow every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay energized and determined",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay proactive and keep hustling",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay inspired to achieve greatness",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to keep striving for excellence",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to wake up every day with motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to build unstoppable self-discipline",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to push myself to the next level",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to embrace a growth mindset",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be hungry for success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stop procrastinating and start doing",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be consistent with my efforts",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to develop a powerful work ethic",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be focused on personal growth",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to take charge of my destiny",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay inspired to achieve my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to turn my dreams into reality",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay determined despite setbacks",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to overcome my fears with action",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to achieve something remarkable",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay resilient and persistent",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be a source of motivation for others",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to cultivate strong habits for success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay on top of my goals",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to focus on taking small steps daily",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to push myself beyond my limits",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to fuel my ambition with hard work",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to make success a daily habit",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay confident in my abilities",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to develop an unshakable mindset",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to remove distractions and focus",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to wake up excited to chase my dreams",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to keep moving forward despite obstacles",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to believe in my success completely",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to make my dreams a top priority",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to feel unstoppable in my pursuits",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to take massive action towards success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to turn my goals into reality",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to stay committed and never give up",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to develop a never-quit attitude",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to take control of my motivation",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to wake up with a purpose every day",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to push myself beyond what I thought possible",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to stay positive and full of energy",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to build a rock-solid determination",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to fuel my passion with discipline",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need to chase excellence in everything I do",
+    "intent":"motivation"
+  },
+  {
+    "text":"I want to be motivated by my vision for success",
+    "intent":"motivation"
+  },
+  {
+    "text":"I need some self-care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take care of myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m focusing on self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to work on my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to improve my self-esteem",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to practice self-care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm focusing on my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to love myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel better about myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to work on my confidence",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take care of my mental health",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to prioritize my well-being",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on my self-esteem",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel more positive about myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to build my confidence",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to improve how I feel about myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to love who I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm taking care of my soul",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to be kinder to myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to show myself more love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need some time for self-care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to value myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on my emotional health",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to practice self-compassion",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to show myself some love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm taking time for self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I deserve to care for myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to nurture my self-esteem",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to appreciate myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to prioritize my self-care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to strengthen my self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on improving my self-esteem",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m practicing self-compassion every day",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take better care of my mental health",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to work on my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel more confident in myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to love myself unconditionally",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to respect myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take care of my mind and body",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m working on building my self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take time for myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to nurture my emotional well-being",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to practice self-acceptance",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to learn to love myself as I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to heal my emotional wounds",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to show more kindness to myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m working on forgiving myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself of my value",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel comfortable in my own skin",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to build a strong sense of self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take better care of my soul",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel worthy of love and care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to put myself first sometimes",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to accept myself fully",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m working on embracing my flaws",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to develop a stronger self-connection",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to stop being so hard on myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to embrace my inner strength",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on self-love and acceptance",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel more at peace with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to practice positive affirmations",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to improve my emotional resilience",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of self-judgment",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to trust myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on my mental health",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to give myself more credit",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to forgive myself and move forward",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to improve my emotional intelligence",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel empowered in my own skin",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to create healthier boundaries for myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to accept the present moment",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on healing my heart",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to care for my mind and spirit",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel more confident in who I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take time to recharge",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to show myself the love I deserve",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to practice self-acceptance daily",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to become more compassionate with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on positive self-talk",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to love every part of myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to believe in my own worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to accept that I'm enough",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to take care of my emotional health",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to be patient with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to practice self-forgiveness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to allow myself to rest",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to appreciate myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that I am worthy",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to find peace within myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of perfectionism",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to treat myself with more love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to build a stronger relationship with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take care of my emotional needs",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to nurture my inner peace",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to recognize my own value",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to forgive myself for past mistakes",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to be more gentle with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to embrace my true self",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to make myself a priority",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to appreciate my strengths",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to give myself the love I give to others",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to stop criticizing myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on healing from within",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to learn how to be kinder to myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to value my mental and emotional well-being",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to create space for self-reflection",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to invest in my own happiness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to let go of my inner critic",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to embrace all parts of who I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to find balance in my life",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to be more mindful of my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to let go of guilt and embrace love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that I am enough",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to take time for myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to prioritize my happiness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on being kinder to myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I deserve to feel good about myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to nurture my inner self",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of negative self-talk",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to build a positive relationship with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to trust myself more",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to be gentle with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel more comfortable with who I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to listen to my emotions",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on my self-care routine",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to give myself permission to rest",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on self-healing",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to prioritize my needs",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to allow myself to make mistakes",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel worthy of self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to embrace my individuality",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to respect my own boundaries",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to take better care of my body",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel secure in my self-worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to focus on my personal growth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to believe in my own abilities",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m working on being more self-aware",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to strengthen my emotional well-being",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to stop being so critical of myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to accept myself unconditionally",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to learn to enjoy my own company",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on my inner peace",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on what makes me happy",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel comfortable setting boundaries",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to learn to validate my own feelings",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm practicing gratitude for myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to stop comparing myself to others",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to embrace my unique qualities",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to acknowledge my progress",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of self-doubt",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to speak to myself with kindness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to love my imperfections",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to take small steps toward self-care",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on what I can control",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on feeling comfortable in my skin",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to accept my emotions without judgment",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to make more time for self-reflection",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to focus on self-acceptance",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on improving my inner dialogue",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of past self-doubts",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to feel confident in my choices",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm embracing my self-growth journey",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to create a self-care plan",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel proud of who I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to stop being so hard on myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm prioritizing my emotional needs",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take a break when I feel overwhelmed",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to celebrate my small wins",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to treat myself with the same kindness I give others",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm working on developing self-trust",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to stop doubting my worth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to honor my feelings without shame",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm making space for self-love in my life",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to set aside time for my well-being",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to release the pressure I put on myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to be patient with my growth",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to embrace my journey at my own pace",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to be more compassionate towards myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm choosing self-care without guilt",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that I am valuable",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm practicing mindfulness to nurture myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to show myself unconditional love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to acknowledge my strengths",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm learning to appreciate myself more each day",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to release self-judgment",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to cultivate more self-confidence",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm making my happiness a priority",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that I deserve kindness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to treat myself with gentleness",
+    "intent":"self_care"
+  },
+  {
+    "text":"I’m learning to be okay with where I am",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to create a safe space for my emotions",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to let go of unrealistic expectations",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that growth takes time",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm allowing myself to heal at my own pace",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to believe in my own potential",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to strengthen my self-identity",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to take time to appreciate my journey",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm practicing radical self-love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to listen to my own needs",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm choosing self-compassion over self-criticism",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to feel at home within myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to create a positive self-image",
+    "intent":"self_care"
+  },
+  {
+    "text":"I want to embrace my flaws with love",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm focusing on nourishing my inner world",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to make peace with myself",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm taking small steps toward self-love every day",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to remind myself that I matter",
+    "intent":"self_care"
+  },
+  {
+    "text":"I'm choosing to be kinder to myself today",
+    "intent":"self_care"
+  },
+  {
+    "text":"I need to love myself as I am right now",
+    "intent":"self_care"
+  },
+  {
+    "text":"I feel so lonely",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m so alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t have any friends",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel isolated",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I have no one to talk to",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel abandoned",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like nobody cares",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m all alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel alone all the time",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel lonely all the time",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel disconnected",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel distant from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t belong anywhere",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel cut off from the world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m lonely",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t have anyone to lean on",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel so alone in this",
+    "intent":"loneliness"
+  },
+  {
+    "text":"No one understands me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish I had someone to talk to",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel forgotten",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel invisible",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t know how to connect with people",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always in isolation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have any support",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like nobody is there for me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have any real friends",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m tired of being alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one is there to listen",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always in my own thoughts",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel disconnected from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t feel seen or heard",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I want someone to care about me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m on my own",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no place in this world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I need someone to talk to",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m missing out",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m trapped in my own thoughts",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel so alone in this situation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like nobody wants to be around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m alone and it feels endless",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel alone in a crowd",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like there’s no one who gets me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel isolated from everyone I know",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t feel like I belong anywhere",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always in my own world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t fit in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish someone would notice me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m invisible to others",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t have anyone to confide in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m fading away",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m alone even when surrounded",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one reaches out to me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m forgotten by everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish I had someone to share with",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one understands how I feel",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m stuck in my own bubble",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel ignored by everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always by myself",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish I had someone to talk to about this",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel left out",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m walking this journey alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish I had people to rely on",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t feel connected to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m struggling with being alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one cares enough to stay",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t know how to make real connections",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m not part of anything",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I wish I had a place where I belong",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m always by myself, and it’s exhausting",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like nobody values me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m drifting away from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t matter",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one is interested in me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m invisible in this world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t fit into any group",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m on the outside looking in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t feel like anyone is really there for me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m constantly overlooked",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t have anyone to share my thoughts with",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel emotionally detached from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m not seen or heard",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m in my own little world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel out of place wherever I go",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m always the third wheel",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like there’s no one who really knows me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I don’t feel like I’m important to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one wants to be around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like everyone has moved on without me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel distant from the people I know",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m not part of the conversation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one listens to me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m disconnected from my own feelings",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one sees the real me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m stuck in this loneliness",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like there’s no one I can turn to",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one shares my pain",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m drifting away from everyone I care about",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel alone even when I’m surrounded by people",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m invisible to everyone around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m being ignored by those around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one really knows me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have nobody to lean on",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m a stranger to the people I know",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel left behind by everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m always on the outside looking in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m too different from everyone else",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m an outsider",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one really understands what I’m going through",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t belong in any group",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t matter to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m just going through the motions of life alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m a burden to others",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like there’s no place for me in this world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm all by myself",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm lost in my own world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no one to turn to",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like nobody notices me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm fading into the background",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no meaningful connections",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm always on my own",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm drifting through life alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm completely alone in my struggles",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no one who truly understands me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just existing, not living",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm constantly being left out",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my loneliness will never end",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm a ghost in my own life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one would notice if I disappeared",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm emotionally isolated",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don't belong anywhere",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm not a priority to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my presence doesn’t matter",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm locked inside my own mind",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm too different to fit in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm always watching from the sidelines",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm missing a connection with people",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t matter to those around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just an observer in life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have anyone who truly cares",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no one who checks on me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m invisible to my friends",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one truly values me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just a background character in life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm completely forgotten",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one remembers I exist",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no meaningful relationships",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm the only one feeling this lonely",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm emotionally disconnected from others",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I can't find my place in the world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm stuck in this cycle of loneliness",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no one who understands my pain",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm living life in isolation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no real emotional support",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no deep connections with anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just floating through life alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m screaming in a room full of people but no one hears me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t matter enough for people to care",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m invisible even in a crowd",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one truly enjoys my company",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one genuinely wants me around",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m not important to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m trapped in my loneliness",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m always forgotten about",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m not good enough to be included",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one misses me when I’m gone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m all alone in my struggles",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m just an afterthought",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m never truly connected to anyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have a real support system",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m slowly fading away from people’s lives",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m always left behind",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no place to call home",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just a burden to others",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don't belong in this world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm always watching life from the outside",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m destined to be alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one wants to hear what I have to say",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m emotionally distant from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my loneliness is swallowing me whole",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one really sees the real me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm constantly yearning for connection",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm missing out on life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm the only one without close friends",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm stuck in a void of isolation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm unimportant to those around me",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m on a deserted island, away from everyone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no bonds that truly matter",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my loneliness is never-ending",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm trapped in a lonely routine",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm not part of any community",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm walking through life alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm just a passing thought in people's minds",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don't have a single person to confide in",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my heart aches from being so alone",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm drowning in my own isolation",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm the only one dealing with this pain",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I'm a stranger in my own life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have anyone to share my joys with",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m the only one without a social circle",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m stuck in my own little world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m unloved and unwanted",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m disconnected from reality",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t have a single true friend",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my loneliness is weighing me down",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m forgotten by those I care about",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no reason to be happy",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m losing myself in my loneliness",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m always searching for someone who cares",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I don’t belong in my own life",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like no one sees my struggles",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no one to share my life with",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like my voice is lost in the noise",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m disappearing into the background",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I have no real presence in this world",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I feel like I’m completely alone in my thoughts",
+    "intent":"loneliness"
+  },
+  {
+    "text":"I’m so angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel furious",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m really mad right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t control my anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so frustrated",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m boiling with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel rage building up inside",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m seething with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so irritated",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to explode",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m livid",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m furious about this",
+    "intent":"anger"
+  },
+  {
+    "text":"I just can’t handle this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so annoyed",
+    "intent":"anger"
+  },
+  {
+    "text":"Everything is making me angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop being angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing control",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m feeling so irritable",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m frustrated beyond belief",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so pissed off",
+    "intent":"anger"
+  },
+  {
+    "text":"This situation is making me so angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t get over this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m really upset right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel my anger growing",
+    "intent":"anger"
+  },
+  {
+    "text":"This is making me furious",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel enraged",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m getting really upset",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m feeling so mad",
+    "intent":"anger"
+  },
+  {
+    "text":"This is driving me crazy",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop being upset",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so worked up right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m going to snap",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t calm down",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel tense with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so fed up",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m furious about everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I can feel my rage building",
+    "intent":"anger"
+  },
+  {
+    "text":"My anger is uncontrollable",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so irritated right now",
+    "intent":"anger"
+  },
+  {
+    "text":"My irritation is through the roof",
+    "intent":"anger"
+  },
+  {
+    "text":"Everything is making me rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m on the edge of my temper",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t shake this irritation",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel enraged with everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m ready to snap from all this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t deal with all this rage",
+    "intent":"anger"
+  },
+  {
+    "text":"My irritation is growing",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m just so angry all the time",
+    "intent":"anger"
+  },
+  {
+    "text":"This constant frustration is killing me",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is consuming me",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m about to lose my mind",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t hold it in anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"Everything is making me so upset",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so pissed off right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing it",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop thinking about how mad I am",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t believe how angry I am",
+    "intent":"anger"
+  },
+  {
+    "text":"My frustration is out of control",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so upset I can’t think straight",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to scream",
+    "intent":"anger"
+  },
+  {
+    "text":"My anger is bubbling over",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m on edge",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to snap",
+    "intent":"anger"
+  },
+  {
+    "text":"I can feel the anger building inside me",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m struggling to keep my temper in check",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so mad I can’t breathe",
+    "intent":"anger"
+  },
+  {
+    "text":"Everything is making me lose my mind",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t contain my frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like everything is going wrong",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like nothing is going right",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m angry at everything right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t take this frustration anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m at my breaking point",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to burst",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m tired of feeling angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so enraged by everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m losing control of my emotions",
+    "intent":"anger"
+  },
+  {
+    "text":"My temper is getting the best of me",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m getting angrier by the second",
+    "intent":"anger"
+  },
+  {
+    "text":"I can feel my anger rising",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m tired of being upset",
+    "intent":"anger"
+  },
+  {
+    "text":"My frustration is overwhelming",
+    "intent":"anger"
+  },
+  {
+    "text":"I just can’t handle this rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like nothing can calm me down",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m fed up with everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m about to explode with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so irritated I can’t focus",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to lose it",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t deal with my anger anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel frustrated beyond belief",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m drowning in my anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I just can’t get rid of this rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t stop being angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m being pushed to my limit",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t seem to shake off this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m at my wit’s end with this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so worked up I can’t think straight",
+    "intent":"anger"
+  },
+  {
+    "text":"My anger is all-consuming",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m going to snap any minute",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so annoyed by everything",
+    "intent":"anger"
+  },
+  {
+    "text":"My rage is unstoppable",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m carrying this anger everywhere",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so upset, I don’t know what to do",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m losing it over the smallest things",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like everything is testing my patience",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so mad I don’t know how to handle it",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t believe how angry this makes me",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m boiling over",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m just so frustrated by everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m going to lose control any second",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t seem to calm down at all",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m filled with so much anger right now",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t seem to shake off this frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my temper is getting worse",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t handle the way I feel anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so frustrated I can’t see straight",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so angry I can’t focus on anything",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is taking over",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so annoyed I’m shaking",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t think without being angry",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop being upset about this",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is endless",
+    "intent":"anger"
+  },
+  {
+    "text":"Everything feels like a trigger for my anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to blow up",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t believe how mad I am",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like punching something",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel a fire burning inside me",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m fuming",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like breaking something",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t control my frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"This is driving me insane",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so irritated I could scream",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my blood is boiling",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to yell at someone",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like throwing things",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so tense with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t take this anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like smashing something",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m furious beyond words",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing my patience",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m at my breaking point",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my temper is out of control",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t hold in my anger any longer",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my head is about to explode",
+    "intent":"anger"
+  },
+  {
+    "text":"This is infuriating",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop clenching my fists",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m burning with rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to lash out",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m on the verge of an outburst",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m tired of holding back my anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’ve had enough",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t tolerate this anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to let all my anger out",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m boiling with frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like screaming at the top of my lungs",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m trapped in my anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop grinding my teeth",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m going to snap any second",
+    "intent":"anger"
+  },
+  {
+    "text":"This situation is driving me crazy",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’ve reached my limit",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m drowning in rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my patience is wearing thin",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stand this anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m being pushed over the edge",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m struggling to keep my anger in check",
+    "intent":"anger"
+  },
+  {
+    "text":"I can feel my body heating up with rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel so infuriated I could cry",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to hit something",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to burst with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stop this frustration from building up",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my nerves are on fire",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m stuck in an endless rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my whole body is tense",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing my grip",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is out of control",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m always on edge",
+    "intent":"anger"
+  },
+  {
+    "text":"I just want to get away from everything",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I have no outlet for my frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like no one understands how angry I am",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m furious at the world",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is suffocating me",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t stand being this mad all the time",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to scream into a pillow",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to have a meltdown",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m about to go off on someone",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to punch a wall",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m too angry to think",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my frustration is overwhelming me",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to run away from this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my blood pressure is through the roof",
+    "intent":"anger"
+  },
+  {
+    "text":"I can’t believe how irritated I am",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my whole body is vibrating with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t breathe from frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m so mad I could cry",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing control of myself",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m fighting back tears of rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to let it all out",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m constantly on the verge of an outburst",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t stand being around anyone",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my thoughts are racing with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m stuck in a cycle of frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my patience is completely gone",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I want to storm out of here",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is boiling over",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my head is spinning with rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is taking control of me",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my frustration is suffocating me",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to be alone before I explode",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my anger is poisoning my thoughts",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I can’t hold back any longer",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to take deep breaths just to calm down",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m spiraling into anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to vent or I’ll lose it",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like everything around me is making me mad",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I want to yell until I lose my voice",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like this rage is never-ending",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m losing my mind from frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my entire body is tense with anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like my heart is racing from being so mad",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m going to scream if one more thing happens",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I just can’t handle this anymore",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need to do something to release this anger",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I need an escape from my rage",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like this anger is never going away",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m on the edge of an explosion",
+    "intent":"anger"
+  },
+  {
+    "text":"I feel like I’m trapped in a storm of frustration",
+    "intent":"anger"
+  },
+  {
+    "text":"I’m having trouble with my mom",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel close to my father",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my parents is strained",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not getting along with my sister",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel distant from my brother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having issues with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my lover is complicated",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to fix things with my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my family doesn’t understand me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m upset with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having problems with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel disconnected from my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel loved by my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my siblings is difficult",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling unsupported by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t care about me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to handle things with my mother",
+    "intent":"relationship"
+  },
+  {
+    "text":"My father and I are not getting along",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure how to fix things with my lover",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel appreciated by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling neglected by my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m struggling with my relationship with my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"My family doesn’t seem to care about me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel misunderstood by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to talk to my brother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel distant from my mother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure where I stand with my lover",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my parents don’t respect me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m worried about my relationship with my sister",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel disconnected from my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel supported by my brother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having conflicts with my father",
+    "intent":"relationship"
+  },
+  {
+    "text":"My family doesn’t communicate well",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship with my parents is fading",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to handle things with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling distant from my lover",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure how to fix things with my sister",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel lost in my relationship with my brother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel ignored by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to talk to my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel abandoned by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to fix things with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is emotionally distant",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m struggling to communicate with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My siblings don’t seem to care about me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel appreciated by my lover",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my parents don’t trust me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know what to do about my relationship with my mother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling left out of family activities",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m struggling with my family dynamics",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel close to my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m walking on eggshells with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m afraid my relationship with my parents will never get better",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m never heard by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my partner is falling apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to talk to my parents about this",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my family doesn’t care about my feelings",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel emotionally drained by my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel neglected by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m unsure of my place in my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel ignored by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling misunderstood by my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"My family and I don’t see eye to eye",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having trouble trusting my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m afraid my relationship with my siblings will fall apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t listen to me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel supported by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m worried my relationship with my mother will never improve",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel like I fit in with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"My siblings and I don’t get along",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t appreciate me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m constantly walking on eggshells with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m not important to my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having trouble understanding my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to make my relationship with my partner better",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my family is non-existent",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel abandoned by my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure how to approach my family about this",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is taking me for granted",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m invisible to my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel distant from my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to reconnect with my parents",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship with my brother is broken",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel stuck in my relationship with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure if I should stay in this relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel distant from my family members",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship with my partner feels unhealthy",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel supported by my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my family doesn’t appreciate me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m afraid to confront my family about this",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t see my worth",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m feeling emotionally disconnected from my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m worried my relationship with my partner won’t survive",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to talk to my parents about my issues",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner and I are growing apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my family is falling apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m having trouble trusting my siblings",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to fix my relationship with my brother",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship with my parents is distant",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to talk to my partner about this",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner and I are drifting apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m losing my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel disconnected from my loved ones",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure how to make things right with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m struggling to connect with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m always at odds with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel emotionally neglected by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel like I matter to my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to handle the tension with my family",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is pulling away",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel loved in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I keep arguing",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m struggling to maintain my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t value me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel emotionally distant from my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know if my partner and I are right for each other",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is one-sided",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m afraid my partner will leave me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel emotionally safe in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t trust me",
+    "intent":"relationship"
+  },
+  {
+    "text":"My relationship feels like it’s falling apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is losing interest",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to communicate with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel lonely in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel like my partner understands me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m not sure if my partner really loves me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel insecure in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner takes me for granted",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t make time for me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t respect me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m afraid my partner is hiding something",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is emotionally unavailable",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner never listens to me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel appreciated in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel stuck in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is draining me",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I don’t spend enough time together",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is toxic",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is too controlling",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t support my dreams",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel emotionally fulfilled in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I can’t be myself around my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I are always fighting",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t prioritize me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner takes advantage of me",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t show me affection",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship lacks intimacy",
+    "intent":"relationship"
+  },
+  {
+    "text":"I’m scared my partner is losing feelings for me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel secure in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t communicate with me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel unimportant in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t appreciate my efforts",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m putting in more effort than my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner makes me feel guilty all the time",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t know how to fix my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t understand my needs",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m the only one trying in this relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel respected in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t acknowledge my feelings",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I don’t connect like we used to",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner keeps secrets from me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t include me in their life",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner is always too busy for me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel emotionally connected to my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is withdrawing from me",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t share their thoughts with me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m losing my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t care about my problems",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel trapped in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m not enough for my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel a strong bond with my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I don’t talk like we used to",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is avoiding me",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner criticizes me too much",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is emotionally cold",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t care about my happiness",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t miss me when we’re apart",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t make an effort",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is going nowhere",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I don’t laugh together anymore",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t value my opinions",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I’m just an option to my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner compares me to others",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I can’t talk to my partner about my problems",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner never compliments me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t notice me anymore",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel emotionally disconnected from my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I have different priorities",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t try to understand me",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel heard in my relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner and I don’t spend quality time together",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner ignores my needs",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t consider my feelings",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t make me feel special",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like I always come second in my partner’s life",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is not invested in our relationship",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t respect my boundaries",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner never asks how I’m feeling",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is becoming distant",
+    "intent":"relationship"
+  },
+  {
+    "text":"I don’t feel emotionally supported by my partner",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner doesn’t make an effort to keep our relationship strong",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is always distracted",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my relationship is slowly fading away",
+    "intent":"relationship"
+  },
+  {
+    "text":"My partner doesn’t make me feel loved anymore",
+    "intent":"relationship"
+  },
+  {
+    "text":"I feel like my partner is not present when we’re together",
+    "intent":"relationship"
+  },
+  {
+    "text":"Thank you so much",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I really appreciate it",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for everything",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so grateful",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t thank you enough",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate everything you’ve done",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you from the bottom of my heart",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m really thankful",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for this",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being there for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate you so much",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t express how grateful I am",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so blessed",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so grateful for everything",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always being there",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m really thankful for this opportunity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for listening",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your understanding",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your advice",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your time",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being such a great friend",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your generosity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t thank you enough for this",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for all the love",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your efforts",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel lucky to have you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for making my day better",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for every little thing",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your patience",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your presence",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I really appreciate your guidance",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being so thoughtful",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for everything you do",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so appreciative of your kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for all your hard work",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always being there for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t tell you how much this means to me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your friendship",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate you more than words can say",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being such an amazing person",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m incredibly thankful for your help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your wisdom",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your constant support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m truly grateful for you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your amazing effort",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your time and effort",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your wonderful advice",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel blessed to have you in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so grateful for your understanding",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being so kind to me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your love and support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the opportunity you’ve given me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for everything you’ve done for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your continuous encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so lucky to know you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the chance to learn from you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate the time you’ve taken for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m deeply thankful for your assistance",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your thoughtfulness and care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for all the wonderful things you do",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your friendship and kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for the joy you bring into my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate all the little things you do for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your guidance and support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your continuous presence in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so lucky to have you by my side",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for being there when I needed you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate everything you’ve done for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your words of encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t thank you enough for being there for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate you more than you know",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being a constant source of positivity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your friendship and love",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate how much you care for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for believing in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m deeply thankful for your help and support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for all the opportunities you’ve opened for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your unwavering support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being an amazing listener",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for showing me so much love",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your thoughtful advice",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so thankful for your company",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your encouragement and strength",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being so generous",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m deeply thankful for your trust",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so grateful for everything you do for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your compassion and understanding",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel incredibly lucky to have you in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your optimism and positivity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for all your support and care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m forever grateful for everything you’ve done",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate all the love you’ve given me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I can’t express how thankful I am for your help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your unending support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your attention and kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for making such a positive impact on my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your genuine care and concern",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful to have you in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always being a positive influence",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m incredibly grateful for your presence",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your patience and understanding",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your thoughtful and kind words",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the love and care you show me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your generosity and time",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for making me feel valued",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for sharing your wisdom with me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for all the moments you’ve shared with me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so blessed to have you in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your support and encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your warm and kind heart",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your never-ending kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your constant support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for helping me become a better person",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m forever grateful for your help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your unconditional support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your generosity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your continuous encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always believing in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for all the love you show me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always being there when I need you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate you more than words can express",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so lucky to have you in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always making me smile",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel truly blessed to know you",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate the effort you put in for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for all your thoughtful gestures",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for taking the time to listen to me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your kindness and warmth",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m deeply grateful for your support and care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always having my back",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your love and kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your selflessness and generosity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for making my life brighter",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly value your friendship",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I feel so blessed to have your support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for being a constant source of strength",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the lessons you’ve taught me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always lifting me up",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so appreciative of everything you do",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for making me feel special",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your unwavering faith in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your patience",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being my guiding light",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your wisdom and advice",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your generosity and care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for standing by my side",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your kindness more than you know",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your thoughtful words",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for your endless encouragement",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly value your presence in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate the way you make me feel valued",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always knowing the right thing to say",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m deeply grateful for your time and effort",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always lifting my spirits",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate the comfort you bring into my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your genuine heart",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always being a positive force",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your understanding",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so grateful for the little things you do",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always showing me kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your caring nature",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your unwavering support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always believing in my dreams",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the sacrifices you’ve made for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for being my rock",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your willingness to help",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so lucky to be surrounded by your love",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your patience and empathy",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the joy you bring into my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always being so considerate",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate the love and care you show me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your generosity of spirit",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your endless kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your honesty and integrity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for making a difference in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your thoughtful support",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for your boundless energy and care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for helping me see the good in life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your constant positivity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always treating me with respect",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your generosity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the warmth of your friendship",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always being so selfless",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the laughter you bring into my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always making time for me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your sincerity and kindness",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the way you inspire me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for being a wonderful presence in my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your endless wisdom",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always showing me patience",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly value your trust and friendship",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so appreciative of the ways you show you care",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for never giving up on me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for the love you bring into my world",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for reminding me of my worth",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate the faith you have in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the peace you bring into my life",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always making me feel at home",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your boundless generosity",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for seeing the best in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your compassion",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for your belief in me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your kind and thoughtful words",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your constant motivation",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always being a listening ear",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly value the positivity you share",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m thankful for the happiness you bring",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for your endless patience and love",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your unwavering loyalty",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for making life’s journey easier",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I appreciate your endless encouragement and cheer",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m so thankful for the love and respect you give me",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thank you for always brightening my day",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I’m grateful for your thoughtful presence",
+    "intent":"gratitude"
+  },
+  {
+    "text":"Thanks for always putting a smile on my face",
+    "intent":"gratitude"
+  },
+  {
+    "text":"I truly appreciate your warmth and kindness",
+    "intent":"gratitude"
+  }
+]
